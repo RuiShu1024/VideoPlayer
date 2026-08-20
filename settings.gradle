@@ -1,0 +1,16 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+
+rootProject.name = 'VideoPlayer-26.1.2'
+include 'mcng-core'
+include 'mcng-fabric-client-26.1.2'
+include 'fabric-26.1.2'
+include 'paper-plugin-26.2'
